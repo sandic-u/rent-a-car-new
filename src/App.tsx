@@ -18,3 +18,4 @@ export default function App() {
     </Router>
   );
 }
+// Finalna verzija aplikacije spremna
